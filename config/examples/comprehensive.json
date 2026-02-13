@@ -1,0 +1,11 @@
+{
+    "warmup_iterations": 5,
+    "measurement_iterations": 20,
+    "gpu_monitoring": true,
+    "batch_size": 1,
+    "sequence_length": 256,
+    "num_tokens_to_generate": 256,
+    "attn_implementation": "sdpa",
+    "compile_kwargs": {"mode": "default"},
+    "kernelize": false
+}

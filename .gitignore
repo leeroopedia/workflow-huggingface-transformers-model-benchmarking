@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Benchmark outputs
+benchmark_results/
+*_profiles/
+*.json
+!config/**/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env

@@ -1,0 +1,11 @@
+{
+    "warmup_iterations": 2,
+    "measurement_iterations": 5,
+    "gpu_monitoring": false,
+    "batch_size": 1,
+    "sequence_length": 64,
+    "num_tokens_to_generate": 32,
+    "attn_implementation": "eager",
+    "compile_kwargs": null,
+    "kernelize": false
+}
